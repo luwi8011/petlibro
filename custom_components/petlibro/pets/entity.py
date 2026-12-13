@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 from collections.abc import Callable
+from dataclasses import dataclass
 from datetime import date
 from functools import cached_property
 from logging import getLogger
@@ -28,11 +29,7 @@ from homeassistant.components.number.const import NumberDeviceClass
 from homeassistant.components.date import DateEntity, DateEntityDescription
 from homeassistant.components.switch import SwitchEntity, SwitchEntityDescription
 from homeassistant.components.select import SelectEntity, SelectEntityDescription
-from homeassistant.components.sensor import (
-    SensorEntity,
-    SensorEntityDescription,
-    dataclass,
-)
+from homeassistant.components.sensor import SensorEntity, SensorEntityDescription
 from homeassistant.components.sensor.const import SensorDeviceClass, SensorStateClass
 from homeassistant.helpers.device_registry import DeviceEntryType, DeviceInfo
 from homeassistant.helpers.entity import EntityDescription
